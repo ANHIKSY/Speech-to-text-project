@@ -36,3 +36,21 @@ if __name__ == "__main__":
     
     # Place a tiny test .wav file in your data/ folder to run this test
     # Usage: python -m src.inference
+
+    # if __name__ == "__main__":
+    # import os
+    
+    # recognizer = SpeechRecognizer()
+    # print("Model loaded successfully!")
+    
+    # # Path to your test file
+    # test_file = os.path.join("data", "test.wav")
+    
+    # if os.path.exists(test_file):
+    #     print(f"Transcribing {test_file}...")
+    #     result = recognizer.transcribe(test_file)
+    #     print("\n--- Transcription Result ---")
+    #     print(result)
+    #     print("----------------------------")
+    # else:
+    #     print(f"\n[!] To finish testing, please drop an audio file at: {test_file}")
